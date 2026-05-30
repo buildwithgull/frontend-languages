@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+     *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.container{
+    width: 100%;
+}
+
+/* SECTION */
+.section{
+    margin-bottom: 50px;
+}
+
+.section h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+    font-size: 32px;
+}
+
+/* GRID LAYOUT */
+.section{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* HEADING FULL WIDTH */
+.section h2{
+    grid-column: 1 / -1;
+}
+
+/* ALL BOXES */
+.box1,
+.box2,
+.box3,
+.box4,
+.box5,
+.box6,
+.box7,
+.box8,
+.box9,
+.box10,
+.box11,
+.box12,
+.box13,
+.box14,
+.box15{
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+/* TEXT */
+.section h3{
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.section p{
+    line-height: 1.5;
+    color: #444;
+}
+
+/* DIFFERENT HOVER COLORS */
+
+.box1:hover{
+    background-color: #ffb3b3;
+    transform: translateY(-8px);
+}
+
+.box2:hover{
+    background-color: #b3d9ff;
+    transform: translateY(-8px);
+}
+
+.box3:hover{
+    background-color: #c2f0c2;
+    transform: translateY(-8px);
+}
+
+.box4:hover{
+    background-color: #ffe0b3;
+    transform: translateY(-8px);
+}
+
+.box5:hover{
+    background-color: #f5b3ff;
+    transform: translateY(-8px);
+}
+
+.box6:hover{
+    background-color: #b3fff0;
+    transform: translateY(-8px);
+}
+
+.box7:hover{
+    background-color: #ffd9b3;
+    transform: translateY(-8px);
+}
+
+.box8:hover{
+    background-color: #d9b3ff;
+    transform: translateY(-8px);
+}
+
+.box9:hover{
+    background-color: #b3ffcc;
+    transform: translateY(-8px);
+}
+
+.box10:hover{
+    background-color: #fff0b3;
+    transform: translateY(-8px);
+}
+
+.box11:hover{
+    background-color: palevioletred;
+    transform: translateY(-8px);
+}
+
+.box12:hover{
+    background-color: #cce0ff;
+    transform: translateY(-8px);
+}
+
+.box13:hover{
+    background-color: #e6ccff;
+    transform: translateY(-8px);
+}
+
+.box14:hover{
+    background-color: #ccffd9;
+    transform: translateY(-8px);
+}
+
+.box15:hover{
+  background-color: seagreen;
+  transform: translateY(-8px);
+}
+
+/* MEDIA QUERY */
+
+@media(max-width: 768px){
+
+    .section{
+        grid-template-columns: 1fr;
+    }
+
+    .section h2{
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+<body>
+    <Div class="container">
+        <div class="section">
+            <h2><i>FRONTEND LANGUAGES</i></h2>
+
+
+
+<div class="box1"> <h3>HTML</h3> <P><b>Inventer:</b>Tim Berners-Lee (1991)</P> </div>
+<div class="box2"> <h3>CSS</h3> <p><b>Inventer:</b>Hakon Wium Lie (1996)</p> </div>
+<div class="box3"> <h3>Dart</h3> <p><b>Inventer:</b>Lars Bak and Kasper Lund at Google (2011)</p> </div>
+<div class="box4"> <h3>TypeScript</h3> <p><b>Inventer:</b>Anders Hejlsberg at Microsoft (2012)</p> </div>
+<div class="box5"> <h3>javaScript</h3> <p><b>Inventer:</b>Brendan Eich (2012)</p>  </div>
+<div class="box6"> <h3>Swift</h3> <p><b>Inventer:</b>Chris Lattner at Apple (2014)</p> </div>
+<div class="box15">  <h3>CoffeScript</h3> <p><b>Inventer:</b>Jeremy Ashkenas (2009) </p>  </div>
+    </Div>
+
+
+    <div class="section">
+        <h2><i>BACKEND LANGUAGES</i></h2>
+
+
+<div class="box7"> <h3>SQL</h3> <p><b>Inventer:</b>Donald D.Chamberlin and Raymond F.Boyce at lBM (1974)</p> </div>
+<div class="box8"> <h3>Python</h3> <p><b>Inventer:</b>Guido Van Rossum (1991)</p> </div>
+<div class="box9"> <h3>PHP</h3> <p><b>Inventer:</b>Rasmus Lerdorf (1994)</p>  </div>
+<div class="box10"> <h3>Java</h3> <p><b>Inventer:</b>James Gosling at Sun Microsystem (1995)</p> </div>
+<div class="box11"> <h3>Ruby</h3> <p><b>Inventer:</b>Yukihiro "Matz" Matsumoto (1995)</p> </div>
+<div class="box12"> <h3>C#</h3> <p><b>Inventer:</b>Anders Hejlsberg at Microsoft (2000)</p> </div>
+<Div class="box13"> <h3>Go(Golang)</h3> <p><b>Inventer:</b>Robert Griezemer, Rob Pike, and Ken Thompson at Google (2009)</p> </Div>
+<div class="box14"> <h3>Rust</h3>  <p><b>Inventer:</b>Graydon Hoare at Mozilla (2010)</p> </div>
+  </div>
+  </div>
+</body>
+</html>
